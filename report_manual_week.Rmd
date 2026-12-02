@@ -289,6 +289,7 @@ processed_data <-
             operations.confidential = `grOperation/opeDesGr/confOperation`,
 
             interagency.narrative = `grInteragencial/interDesGr/InteragencyInfo`,
+            interagency.links = str_replace_all(`grInteragencial/interDesGr/links_interagencies`, "\\s+|,+|;+", "\n"),
             interagency.categories = map_chr(`grInteragencial/interDesGr/interCat`, transform_interagency_categories),
             interagency.confidential = `grInteragencial/interDesGr/confInter`,
 
